@@ -25,7 +25,7 @@ Seluruh fitur dibangun dengan mengimplementasikan struktur data dan algoritma in
 4. **Binary Search Tree (`BST`) & Rekursi** — Penyusunan kamus frekuensi kemunculan kata secara terurut alfabetis (*In-Order Traversal*).  
 5. **Sorting (`Quick Sort`)** — Pengurutan peringkat kemiripan seluruh pasangan dokumen dari tertinggi ke terendah.  
 6. **Stack (`LIFO`)** — Pencatatan riwayat pemeriksaan dokumen terbaru selama sesi berjalan.  
-7. **Graf (`BFS` \- Breadth-First Search)** — *(Modul tambahan pada `BFS.java`)* Penelusuran keterhubungan dokumen/jaringan kemiripan berbasis graf.
+
 
 ---
 
@@ -46,13 +46,12 @@ Agar kode tetap selaras saat di-*merge*, gunakan kontrak nama *class*, *method*,
 
 | Modul / Fitur | Class / Method Target | Struktur Data Utama | Penanggung Jawab |
 | :---- | :---- | :---- | :---- |
-| **Menu 1:** Input & Tokenisasi Teks | `MesinKata.start()`, `ekstrakSemuaKata()`, `menuInputDokumen()` | Mesin Abstrak & `HashMap<String, String>` | *(Isi Nama)* |
-| **Menu 2:** Cek Kemiripan 2 Dokumen | `hitungKemiripan(String t1, String t2)` | `HashSet<String>` (Intersection & Union) | *(Isi Nama)* |
+| **Menu 1:** Input & Tokenisasi Teks | `MesinKata.start()`, `ekstrakSemuaKata()`, `menuInputDokumen()` | Mesin Abstrak & `HashMap<String, String>` | *FATHAN SYAHQILA HARIEL* |
+| **Menu 2:** Cek Kemiripan 2 Dokumen | `hitungKemiripan(String t1, String t2)` | `HashSet<String>` (Intersection & Union) | *MARCELL PUTRA PRATAMA* |
 | **Menu 3:** Filter Stopwords & Kata Unik | `menuKataUnik()` | `HashSet<String>` (`removeAll`) | *(Isi Nama)* |
 | **Menu 4:** Kamus Frekuensi Kata | `KamusBST.insert()`, `inOrderRec()` | Binary Search Tree (BST) & Rekursi | *(Isi Nama)* |
 | **Menu 5:** Peringkat Kemiripan | `quickSort()`, `partition()` | `List<HasilKemiripan>` & Quick Sort | *(Isi Nama)* |
-| **Menu 6:** Riwayat Pemeriksaan | `menuRiwayatStack()` | `Stack<String>` (LIFO) | *(Isi Nama)* |
-| **Modul Graf:** Penelusuran Jaringan | `BFS.java` | Graf (`Adjacency List`) & `Queue` | *(Isi Nama)* |
+| **Menu 6:** Riwayat Pemeriksaan | `menuRiwayatStack()` | `Stack<String>` (LIFO) | *M. ADNAN SYARIF ASHIDIK* |
 
 ---
 
