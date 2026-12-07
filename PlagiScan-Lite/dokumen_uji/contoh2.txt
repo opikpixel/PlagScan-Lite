@@ -1,0 +1,4 @@
+Struktur data merupakan bagian penting dalam algoritma komputer.
+Struktur data digunakan untuk menyimpan dan mengatur informasi.
+Array, linked list, stack, dan queue adalah contoh struktur data.
+Algoritma membantu program bekerja secara cepat dan efisien.
