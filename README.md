@@ -103,9 +103,9 @@ Agar kode tetap selaras saat di-*merge*, gunakan kontrak nama *class*, *method*,
 | :---- | :---- | :---- | :---- |
 | **Menu 1:** Input & Tokenisasi Teks | `PlagiScanMenu1.ekstrakToken()`, `menuEkstraksi()`, `DocumentReader.bacaDokumen()` | Mesin Abstrak (`MesinKarakter`) & `HashMap<String, String>` | *FATHAN SYAHQILA HARIEL* |
 | **Menu 2:** Cek Kemiripan 2 Dokumen | `CekKemiripan.hitungKemiripan()`, `menuCekKemiripan()` | `HashMap<String, String>` & `HashSet<String>` (Intersection & Union) | *MARCELL PUTRA PRATAMA* |
-| **Menu 3:** Filter Stopwords & Kata Unik | `FilterStopwords.menuKataUnik()`, `analisisToken()`, `filterKataUnik()` | `HashSet<String>` (`retainAll` & `removeAll`) | *(Isi Nama)* |
-| **Menu 4:** Kamus Frekuensi Kata | `KamusBST.insert()`, `insertRec()`, `inOrderRec()`, `cariKata()` | Binary Search Tree (BST) & Rekursi | *(Isi Nama)* |
-| **Menu 5:** Peringkat Kemiripan | `PeringkatKemiripan.jalankan()`, `quickSort()`, `partition()`, `binarySearch()` | `List<HasilKemiripan>`, Quick Sort & Binary Search | *(Isi Nama)* |
+| **Menu 3:** Filter Stopwords & Kata Unik | `FilterStopwords.menuKataUnik()`, `analisisToken()`, `filterKataUnik()` | `HashSet<String>` (`retainAll` & `removeAll`) | *LUTFI ALHAMSYAH* |
+| **Menu 4:** Kamus Frekuensi Kata | `KamusBST.insert()`, `insertRec()`, `inOrderRec()`, `cariKata()` | Binary Search Tree (BST) & Rekursi | *IBHAM WIRADINATA* |
+| **Menu 5:** Peringkat Kemiripan | `PeringkatKemiripan.jalankan()`, `quickSort()`, `partition()`, `binarySearch()` | `List<HasilKemiripan>`, Quick Sort & Binary Search | *KUSNUL KOTIMAH* |
 | **Menu 6:** Riwayat Pemeriksaan | `RiwayatPemeriksaan.menuRiwayatStack()`, `tambahRiwayat()` | `Stack<String>` (LIFO) | *M. ADNAN SYARIF ASHIDIK* |
 
 ---
