@@ -20,7 +20,7 @@ import java.util.Stack;
  * Menu:
  *   Menu 1 -> PlagiScanMenu1
  *   Menu 2 -> CekKemiripan
- *   Menu 3 -> Filter Stopwords & Kata Unik
+ *   Menu 3 -> FilterStopwords
  *   Menu 4 -> KamusBST
  *   Menu 5 -> PeringkatKemiripan
  *   Menu 6 -> RiwayatPemeriksaan
@@ -36,7 +36,7 @@ public class PlagiScanLite {
 
     static HashMap<String, String> databaseDokumen = new LinkedHashMap<>();
 
-    static HashSet<String> stopwords = new HashSet<>();
+    static HashSet<String> stopwords = FilterStopwords.buatStopwordsBawaan();
 
     static List<PeringkatKemiripan.HasilKemiripan> daftarSkor =
             new ArrayList<>();
@@ -74,9 +74,10 @@ public class PlagiScanLite {
                     break;
 
                 case 3:
-                    System.out.println(
-                            ">> [3] Filter Stopwords & Kata Unik "
-                            + "(menunggu kode Menu 3)"
+                    FilterStopwords.jalankan(
+                            databaseDokumen,
+                            stopwords,
+                            input
                     );
                     break;
 
