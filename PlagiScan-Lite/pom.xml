@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    pom.xml = "Project Object Model"
+    File ini adalah KTP + resep proyek untuk Maven:
+    - identitas proyek (groupId, artifactId, version)
+    - versi Java yang dipakai
+    - library yang dibutuhkan (dependency), misalnya Apache Tika
+    - cara compile dan menjalankan program (plugin)
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- ===== IDENTITAS PROYEK ===== -->
+    <groupId>com.plagiscan</groupId>          <!-- nama "organisasi", sama dengan nama package -->
+    <artifactId>plagiscan-lite</artifactId>   <!-- nama proyek -->
+    <version>1.0-SNAPSHOT</version>           <!-- versi proyek (SNAPSHOT = masih dikembangkan) -->
+    <packaging>jar</packaging>
+    <name>PlagiScan Lite</name>
+
+    <!-- ===== PENGATURAN UMUM ===== -->
+    <properties>
+        <!-- Semua file .java dibaca sebagai UTF-8 (aman untuk huruf seperti ←, ∩, ∪) -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <!-- Kode di-compile untuk Java 17.
+             JDK 17, 21, maupun 25 bisa menjalankannya, jadi anggota kelompok
+             yang JDK-nya berbeda tetap bisa ikut build. -->
+        <maven.compiler.release>17</maven.compiler.release>
+
+        <!-- Versi Apache Tika ditulis di satu tempat supaya mudah diganti -->
+        <tika.version>3.3.3</tika.version>
+
+        <!-- Class yang punya method main() untuk dijalankan -->
+        <exec.mainClass>com.plagiscan.PlagiScanLite</exec.mainClass>
+    </properties>
+
+    <!-- ===== LIBRARY YANG DIBUTUHKAN ===== -->
+    <dependencies>
+        <!-- Inti Apache Tika: deteksi jenis file + class Tika -->
+        <dependency>
+            <groupId>org.apache.tika</groupId>
+            <artifactId>tika-core</artifactId>
+            <version>${tika.version}</version>
+        </dependency>
+
+        <!-- Kumpulan parser standar Tika: PDF (PDFBox), DOC & DOCX (Apache POI), TXT -->
+        <dependency>
+            <groupId>org.apache.tika</groupId>
+            <artifactId>tika-parsers-standard-package</artifactId>
+            <version>${tika.version}</version>
+        </dependency>
+
+        <!-- Tika memakai SLF4J untuk mencatat log, tapi tidak menyertakan "penerima" log.
+             Tanpa ini akan muncul peringatan "SLF4J: No SLF4J providers were found".
+             slf4j-nop = penerima log yang diam (tidak mencetak apa pun).
+             Versi disamakan dengan yang dipakai Tika 3.3.3 (slf4j 2.0.20). -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-nop</artifactId>
+            <version>2.0.20</version>
+        </dependency>
+    </dependencies>
+
+    <!-- ===== CARA BUILD & MENJALANKAN ===== -->
+    <build>
+        <plugins>
+            <!-- Plugin untuk meng-compile kode Java -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.15.0</version>
+            </plugin>
+
+            <!-- Plugin untuk menjalankan program lewat: mvn exec:java -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.6.4</version>
+                <configuration>
+                    <mainClass>${exec.mainClass}</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

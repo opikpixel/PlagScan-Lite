@@ -1,0 +1,1 @@
+Struktur data adalah cara menyimpan dan mengatur data di dalam komputer agar dapat digunakan secara efisien. Contoh struktur data yang sering dipakai adalah array, linked list, stack, queue, tree, dan graph. Pemilihan struktur data yang tepat membuat algoritma menjadi lebih cepat dan program lebih sederhana.
