@@ -16,7 +16,7 @@ pemeriksaan, dan menelusuri jaringan kemiripan dokumen.
 | 1 | Ekstraksi & Pembersihan Teks | `PlagiScanMenu1` + `DocumentReader` | Mesin Karakter & Mesin Kata, Apache Tika |
 | 2 | Cek Kemiripan 2 Dokumen | `CekKemiripan` | HashMap, Jaccard Similarity |
 | 3 | Filter Stopwords & Kata Unik | *(menunggu kode)* | Set / HashSet |
-| 4 | Kamus Frekuensi Kata | *(menunggu kode)* | Binary Search Tree & Rekursi |
+| 4 | Kamus Frekuensi Kata | `KamusBST` | Binary Search Tree & Rekursi |
 | 5 | Peringkat Kemiripan | `PeringkatKemiripan` | Quick Sort & Binary Search |
 | 6 | Riwayat Pemeriksaan | `RiwayatPemeriksaan` | Stack (LIFO) |
 | 7 | Jaringan Kemiripan (tambahan) | `BFS` | Graf (Adjacency List), Queue, BFS |
@@ -119,6 +119,7 @@ PlagiScan-Lite/
     │   ├── DocumentReader.java       pembaca dokumen (Apache Tika)
     │   ├── PlagiScanMenu1.java       Menu 1
     │   ├── CekKemiripan.java         Menu 2
+    │   ├── KamusBST.java             Menu 4
     │   ├── PeringkatKemiripan.java   Menu 5
     │   ├── RiwayatPemeriksaan.java   Menu 6
     │   └── BFS.java                  Menu 7

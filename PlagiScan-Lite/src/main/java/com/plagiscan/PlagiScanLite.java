@@ -21,7 +21,7 @@ import java.util.Stack;
  *   Menu 1 -> PlagiScanMenu1
  *   Menu 2 -> CekKemiripan
  *   Menu 3 -> Filter Stopwords & Kata Unik
- *   Menu 4 -> Kamus Frekuensi Kata (BST)
+ *   Menu 4 -> KamusBST
  *   Menu 5 -> PeringkatKemiripan
  *   Menu 6 -> RiwayatPemeriksaan
  *
@@ -81,9 +81,10 @@ public class PlagiScanLite {
                     break;
 
                 case 4:
-                    System.out.println(
-                            ">> [4] Kamus Frekuensi Kata - BST "
-                            + "(menunggu kode Menu 4)"
+                    KamusBST.jalankan(
+                            databaseDokumen,
+                            stopwords,
+                            input
                     );
                     break;
 
